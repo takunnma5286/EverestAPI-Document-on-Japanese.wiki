@@ -1,29 +1,29 @@
 # 目次:
-- [**Modのプレイ**](#playing-mods)
-  - [**何から始めればいいですか?**](#where-do-i-start)
-  - [**どこでModを入手できますか?**](#where-do-i-get-mods)
-  - [**Nintendo SwitchでModをプレイできますか?**](#can-i-mod-a-nintendo-switch)
-  - [**Steam DeckでModをプレイできますか?**](#can-i-mod-a-steam-deck)
-  - [**どのPCバージョンでModをプレイすることが可能ですか?**](#which-pc-versions-can-be-modded)
-  - [**どうやってセーブデータをバックアップしますか?**](#how-can-i-backup-my-savedata)
-  - [**.NET Core Everestとは何ですか?**](#whats-net-core-everest)
+- [**Modのプレイ**](#Modのプレイ)
+  - [**何から始めればいいですか?**](#何から始めればいいですか?)
+  - [**どこでModを入手できますか?**](#どこでModを入手できますか?)
+  - [**Nintendo SwitchでModをプレイできますか?**](#Nintendo SwitchでModをプレイできますか?)
+  - [**Steam DeckでModをプレイできますか?**](#Steam DeckでModをプレイできますか?)
+  - [**どのPCバージョンでModをプレイすることが可能ですか?**](#どのPCバージョンでModをプレイすることが可能ですか?)
+  - [**セーブデータをバックアップする方法は?**](#セーブデータをバックアップする方法は?)
+  - [**.NET Core Everestとは何ですか?**](#.NET Core Everestとは何ですか?)
 
-- [**マップの作成**](#making-maps)
-  - [**マップ作成に必要なものは?**](#what-do-you-use-to-make-maps)
-  - [**カスタムマップをプレイするには?**](#how-do-i-play-my-custom-map)
-  - [**ファイル拡張子を表示する方法は?**](#how-do-i-see-file-extensions)
-  - [**なぜフォルダーにニックネームとMod名を含める必要がありますか?**](#why-do-i-have-to-include-my-nickname-and-modname-in-my-folders)
-  - [**マップの特定の構成を変更/追加する方法は?**](#how-do-i-changeaddconfigure-for-my-map)
-  - [**Lönnは何と呼ばれますか?**](#what-is-called-in-lönn)
-  - [**マップに背景を追加する方法は?**](#how-do-i-add-a-background-to-my-map)
-  - [**カスタムオブジェクトをマップに追加する方法は?**](#how-do-i-add-custom-to-my-map)
-  - [**「Flags」は何ですか?**](#what-are-flags)
+- [**マップの作成**](#マップの作成)
+  - [**マップ作成に必要なものは?**](#マップ作成に必要なものは?)
+  - [**カスタムマップをプレイするには?**](#カスタムマップをプレイするには?)
+  - [**ファイル拡張子を表示する方法は?**](#ファイル拡張子を表示する方法は?)
+  - [**なぜフォルダーにニックネームとMod名を含める必要がありますか?**](なぜフォルダーにニックネームとMod名を含める必要がありますか?)
+  - [**マップの特定の構成を変更/追加する方法は?**](#マップの特定の構成を変更/追加する方法は?)
+  - [**Lönnは何と呼ばれますか?**](#Lönnは何と呼ばれますか?)
+  - [**マップに背景を追加する方法は?**](マップに背景を追加する方法は?)
+  - [**カスタムオブジェクトをマップに追加する方法は?**](#カスタムオブジェクトをマップに追加する方法は?)
+  - [**「Flags」は何ですか?**](#「Flags」は何ですか?)
 
-- [**コードModの作成**](#making-code-mods)
-  - [**Celesteのコードを見るために何を使えばいいですか?**](#what-are-you-using-to-look-at-celestes-code)
-  - [**Celesteのコードを変更するために何を使えばいいですか?**](#what-are-you-using-to-modify-celestes-code)
-  - [**コードModの作成はどのように始めればいいですか?**](#how-do-i-start-making-code-mods)
-  - [**Coreのアップデート後にコードModをビルドできないのはなぜですか?**](#why-cant-i-build-my-code-mod-after-an-update-to-core)
+- [**コードModの作成**](#コードModの作成)
+  - [**Celesteのコードを見るために何を使えばいいですか?**](#Celesteのコードを見るために何を使えばいいですか?)
+  - [**Celesteのコードを変更するために何を使えばいいですか?**](#Celesteのコードを変更するために何を使えばいいですか?)
+  - [**コードModの作成はどのように始めればいいですか?**](#コードModの作成はどのように始めればいいですか?)
+  - [**Coreのアップデート後にコードModをビルドできないのはなぜですか?**](#Coreのアップデート後にコードModをビルドできないのはなぜですか?)
 
 
 # Modのプレイ
@@ -47,7 +47,7 @@
 
 :heavy_check_mark: Steam、Epic Games、およびitch.ioのバージョンでModを**プレイ可能**です。
 
-:x: Microsoft / Xbox StoreバージョンはModをプレイ**できません**。  
+:x: Microsoft / Xbox StoreバージョンではModをプレイ**できません**。  
 詳細は、[こちらの投稿 :link:](https://discord.com/channels/403698615446536203/683777712115941407/774671383828496514)を参照してください [Celeste Discord :link:](https://discord.gg/6qjaePQ) (以下、要約):
 >- ゲームは、ユーザーごとのライセンスベースに暗号化されているため、**ゲームをクラックせずにマップやテキストを置き換えることもできません**。
 >- [Universal Windows Platform :link:](https://docs.microsoft.com/en-us/windows/uwp/get-started/universal-application-platform-guide)および[.NET Native :link:](https://docs.microsoft.com/en-us/dotnet/framework/net-native/net-native-and-compilation)を使用して構築されており、**Modローダーは完全に再作成する必要があります**。
