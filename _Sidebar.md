@@ -54,7 +54,7 @@
 [**エンティティのリスキニング**](Reskinning-Entities)  
 [**デカールについて**](Decal-Registry)  
 [**チャプタークリア画面**](Chapter-Complete-Screen)  
-[**カスタムポートレート**](Custom-Portraits)
+[**カスタムの顔**](Custom-Portraits)
 
 オーディオ
 -----
