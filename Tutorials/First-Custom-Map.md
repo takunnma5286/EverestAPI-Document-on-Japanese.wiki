@@ -1,32 +1,32 @@
-This tutorial involves creating a very simple custom map, and packaging it to be ready for release.
+このチュートリアルでは、非常にシンプルなカスタムマップを作成し、modの配布の準備を整える方法について説明します。
 
-This page assumes that you have already set up [Everest :link:](https://everestapi.github.io).
+このページでは、すでに [Everest :link:](https://everestapi.github.io) をセットアップ済みであることを前提としています。
 
-# Table of Contents:
+# 目次:
 
 <details>
-<summary>Click to expand the Table of Contents</summary>
+<summary>クリックして目次を展開</summary>
 
-*    [Required software](#required-software)
-*    [Mod setup](#mod-setup)
-*    [Setting up Lönn](#setting-up-lönn)
-*    [Creating a map](#creating-a-map)
-*    [Saving your map](#saving-your-map)
-*    [Playing your map](#playing-your-map)
-*    [Adding more rooms](#adding-more-rooms)
-*    [Changing the name](#changing-the-name)
-*    [Packaging your mod](#packaging-your-mod)
-*    [Tips and tricks](#tips-and-tricks)
+*    [必要なソフトウェア](#必要なソフトウェア)
+*    [Modのセットアップ](#modのセットアップ)
+*    [Lönnのセットアップ](#Lönnのセットアップ)
+*    [マップの作成](#マップの作成)
+*    [マップの保存](#マップの保存)
+*    [マップのプレイ](#マップのプレイ)
+*    [部屋の追加](#部屋の追加)
+*    [名前の変更](#名前の変更)
+*    [Modのパッケージ化](#Modのパッケージ化)
+*    [ヒントとテクニック](#ヒントとテクニック)
 
 </details>
 
-# Required software
-Install [Lönn :link:](https://github.com/CelestialCartographers/Loenn) through [Olympus :link:](https://everestapi.github.io/#installing-everest), or by downloading and extracting (un-zipping) the latest [GitHub Release :link:](https://github.com/CelestialCartographers/Loenn/releases).
+# 必要なソフトウェア
+[Lönn :link:](https://github.com/CelestialCartographers/Loenn) を [Olympus :link:](https://everestapi.github.io/#installing-everest) を通じてインストールするか、最新の [GitHubリリース :link:](https://github.com/CelestialCartographers/Loenn/releases) をダウンロードして解凍してください。
 
-# Mod setup
-Follow the [Mod Setup Tutorial](Mod-Setup) to set up your mod.
+# Modのセットアップ
+[Modセットアップチュートリアル](Mod-Setup)に従って、Modをセットアップしてください。
 
-Create the following folders inside your mod folder. The `Maps` folder should be next to the `everest.yaml` file:
+Modフォルダー内に次のフォルダーを作成してください。 `Maps` フォルダーは `everest.yaml` ファイルと同じ階層に配置されているべきです:
 ```
 Celeste
 - Mods
@@ -36,63 +36,67 @@ Celeste
         - MyExampleMod
 ```
 
-# Setting up Lönn
-Launch Lönn, and select the `Celeste.exe` file (or `Celeste.dll` if you're on the core branch) in your Celeste install folder when prompted.
+# Lönnのセットアップ
+Lönnを起動し、Celesteのインストールフォルダー内の `Celeste.exe` ファイル（コアブランチの場合は `Celeste.dll` ）を選択してください。
 
-By default, Lönn opens the vanilla Summit map. **DO NOT EDIT IT**. Select `File` -> `New` in the menu to create a new map.
+デフォルトではバニラのマップが開きます。 **決して編集しないでください** 、メニューから `File` -> `New` を選択し、新しいマップを作成してください
 
 ![New File Menu](https://user-images.githubusercontent.com/53288101/211238443-1833a471-1362-4f1e-a477-aa2777c08950.png)
 
+# マップの作成
 
-# Creating a map
-
-## Create a room
-Start by creating a room with `Room` -> `Add`. In the window that appears, enter a name for your room (ex: "a-00") and click `Save changes`, then `Close window`.
+## 部屋の作成
+`Room` -> `Add` を選択して部屋を作成します。表示されるウィンドウで、部屋の名前を入力してください（例： "a-00"） 、その後 `Save changes`、 `Close window` をクリックしてください。
 ![Create Room Window](https://user-images.githubusercontent.com/53288101/211238445-2bfa5978-1534-4183-9c6c-2e085cc43f04.png)
-Scroll to zoom in and out, and drag the canvas while holding right click to center the room on your screen.
+ズームインとアウトはスクロールで行い、部屋をドラッグすることで動かせます
 
-## Add tiles
-Now add some tiles. In the menu to the right of the screen, select `Brush` -> `Foreground Tiles` -> `Stone`, then click and drag inside the room to paint some tiles in.
+## タイルの追加
+次に、いくつかのタイルを追加します。画面右側のメニューで `Brush` -> `Foreground Tiles` -> `Stone` を選択し、部屋内でいくつかのタイルを塗りつぶします。
 ![Tile Placement](https://user-images.githubusercontent.com/53288101/211238446-4c9fe0e0-e97e-49cb-9a22-186c0ff26d38.png)
 
-## Add a spawn point
-Lastly, add a spawn point by selecting `Placements` -> `Entities` -> `Player (Spawn Point)`. Make note of the search bar at the bottom of the selection menu, as a common mistake is to leave something in it that would cause no placements or tiles to show up.
+## スポーンポイントの追加
+最後に、`Placements` -> `Entities` -> `Player (Spawn Point)` を選択してスポーンポイントを追加します。選択メニューの下部にある検索バーに注意してください。一般的な間違いは、何も入力せずに残しておくことで、配置やタイルが表示されなくなることです。
 ![Player Spawn Point Placement](https://user-images.githubusercontent.com/53288101/211238447-69bafd79-b3ea-45f4-aea1-154ed313426a.png)
 
-**:warning: Every playable room *must* contain at least one Player Spawn Point entity.**
+**:warning: すべてのプレイ可能なルームには、少なくとも*1つ*のプレイヤー スポーン ポイント エンティティが含まれている必要があります。**
 
 
-# Saving your map
-Select `File` -> `Save` in the menu to open a save window. Within the window, navigate to the folder you created for your mod in [Mod Setup](#mod-setup). Save your map in `Celeste/Mods/MyExampleMod/Maps/MyName/MyExampleMod/` with the name `MyMap.bin`.
+# マップの保存
+メニューの `File` -> `Save` を選択して保存ウィンドウを開きます。ウィンドウ内で、[Mod Setup](#modのセットアップ) で作成したフォルダーに移動してください。 `Celeste/Mods/MyExampleMod/Maps/MyName/MyExampleMod/` に `MyMap.bin` という名前でマップを保存してください。
 
 
-# Playing your map
-Launch Everest using the [DEBUG save file](Debug-Mode#the-debug-save) and navigate to the map selection screen. Here you can use the up and down arrows to switch between campaigns (level sets), or press the Journal button to search.
+# マップのプレイ
+[DEBUGモード :link:](Debug-Mode#the-debug-save) を使用してEverestを起動し、マップ選択画面に移動します。ここでは、上下の矢印を使用してキャンペーン（レベルセット）を切り替えるか、ジャーナルボタンを押して検索できます。
 
-Find your map and open it. It will currently be displayed as `MyName_MyExampleMod_MyMap` in the `MyName_MyExampleMod` campaign. These issues will be addressed [later in this tutorial](#changing-the-name).
+それらを使用してマップを探し、開いてください。現時点では、`MyName_MyExampleMod_MyMap` として表示されます。これらの問題は、[このチュートリアルの後で](#名前の変更) 解決されます。
 
-If you encounter any errors when trying to load the map, post them in the `#modding_help` channel of the [Celeste Discord :link:](https://discord.gg/celeste).
+マップを読み込む際にエラーが発生した場合は、その旨を [Celeste Discord :link:](https://discord.gg/celeste) の `#modding_help` チャンネルに投稿してください。
 
 
-# Adding more rooms
-Back in Lönn, open the `Room` -> `Add` menu once more. Give it a new name (ex: "a-01"), and press `Save changes` and `Close window`.
+# 部屋の追加
+Lönnに戻り、再度 `Room` -> `Add` メニューを開きます。新しい名前を付けてください（例： "a-01"） 、その後、`Save changes`、 `Close window` を押してください。
 
-:information_source: The new room may be created on top of your existing room, making it look like it is empty.
+:information_source: 新しく作成された部屋は、既存の部屋の上に作成される場合があります。これにより、部屋が作成されていないかのように見えます
 
-The new room can be moved with the arrow keys while holding `Alt`. Move it next to the existing room, so that they are touching, but not overlapping.
+新しく作成された部屋は `Alt` キーを押しながら矢印キーを使用して移動できます。既存の部屋の隣に移動し、接触しているが重なっていないようにします。
 
-Now, repeat the process of adding some tiles and a `Player (Spawn Point)` entity.
+そして、タイルと `Player (Spawn Point)` エンティティを追加するプロセスを繰り返します。
 ![Adding more rooms](https://user-images.githubusercontent.com/53288101/211241911-b9b43850-9ce2-44da-87e2-70497d538488.png)
 
-Saving the map should cause it to be refreshed in Everest to show the new changes.
+マップを保存すると、Everestで変更が自動的にロードされるはずです
 
 
-# Changing the name
-As mentioned previously, the name displayed for the map is currently `MyName_MyExampleMod_MyMap`, which reflects the location of the .bin file.
+# 名前の変更
+先述の通り、マップに表示される名前は現在 `MyName_MyExampleMod_MyMap` となっており、これは .bin ファイルの場所を反映しています。
 
-It can be set to anything you want by adding the appropriate [dialog keys](Generated-Dialog-Keys) to the game.
+適切な [ダイアログキー](Generated-Dialog-Keys) をゲームに追加することで、任意の名前に設定できます。
 
-Start by adding a folder next to the `Maps` folder in your mod, and name it `Dialog`. Within it, create a text file called `English.txt`. Your mod should now have this structure:
+まず、`Maps`の隣に `Dialog` という名前のフォルダーを追加し、その中に `English.txt` という名前のテキストファイルを作成してください。Modの構造は次のようになります:
+
+:information_source: **これはceleste(あるいはEvelest)内で設定された言語によって、読み込まれるテキストファイルが異なります、
+もし日本語のModを作成したい場合は、`English.txt`を`Japanese.txt`に読み替えてください**
+
+ただ、`English.txt`しかない場合はそれが読み込まれますが、それに日本語を書かないべきです
 ```
 Celeste
 - Mods
@@ -106,31 +110,28 @@ Celeste
     - everest.yaml
 ```
 
-Open the `English.txt` file and add the following text:
+`English.txt` ファイルを開き、次のテキストを追加してください:
 ```sh
 MyName_MyExampleMod= A Cool Campaign
 MyName_MyExampleMod_MyMap= My First Map
 ```
 
-This will set both the name of the map and the name of the campaign in the level select menu.
+これにより、レベル選択メニューでのマップ名とキャンペーン名が設定されます。
 
-# Packaging your mod
-Since you already have the `everest.yaml` set up for your mod, all that is needed to package it is to compress it into a zip archive.
+# Modのパッケージ化
+すでにModの `everest.yaml` をセットアップしているため、パッケージ化にはそれをzipアーカイブに圧縮するだけです。
 
-:warning: Make sure to zip the *contents* of your mod folder, not the folder itself
+:warning: フォルダー自体**ではなく**、Modフォルダーの **内容** を圧縮してください
 ![Archive the mod folder](https://maddie480.ovh/img/zip.png)
 
-:warning: Don't keep a zipped version of your mod alongside the folder version, since it will cause issues with asset conflicts. Only zip your mod to send it to others.
+:warning: フォルダーとzip形式のModのどちらともを読み込ませないでください、これはアセットの競合に問題を引き起こします。もしzipファイルを配布する場合、解凍せずにそのままフォルダーにいれるように指示してください
 
-# Tips and tricks
-## Ending the level
-A level can be ended using a `Complete Area` trigger, or with a `Crystal Heart` when `End Level on Heart` is enabled in the map metadata.
+# ヒントとテクニック
+## レベルの終了
+`Complete Area` トリガーを使用するか、マップのメタデータで `End Level on Heart` が有効になっている場合は、 `Crystal Heart` を使用してレベルを終了できます。
 
-## Preventing backtracking
-The standard way of preventing the player from returning to a previous room is to place an `Invisible Barrier` just off-screen of the room you want the player to stay in. The barrier will only be loaded when they enter the room, so it will not prevent them from leaving the previous room.
+## 戻れないようにする
+前の部屋に戻れないようにする標準的な方法は、希望する部屋の少し画面外に `Invisible Barrier` を配置することです。このバリアは、プレイヤーが部屋に入るときにのみ読み込まれるため、前の部屋を出るのを妨げることはありません。
 
-## What's ____ called?
-If you're unsure what an entity is called, make sure to check the vanilla [Entity and Trigger List :link:](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation) and the [Custom Entity List :link:](https://maddie480.ovh/celeste/custom-entity-catalog) for modded entities.
-
-
-### Make sure to check out the sidebar of this wiki for many more resources!
+## エンティティの名前がわかりません
+エンティティの名前がわからない場合は、バニラの [エンティティとトリガーリスト :link:](https://github.com/EverestAPI/Resources/wiki/Entity-and-Trigger-Documentation) と [カスタムエンティティリスト :link:](https://maddie480.ovh/celeste/custom-entity-catalog) を確認してください。
