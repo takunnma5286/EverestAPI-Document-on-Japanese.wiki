@@ -48,6 +48,7 @@ Lönnを起動し、Celesteのインストールフォルダー内の `Celeste.e
 ## 部屋の作成
 `Room` -> `Add` を選択して部屋を作成します。表示されるウィンドウで、部屋の名前を入力してください（例： "a-00"） 、その後 `Save changes`、 `Close window` をクリックしてください。
 ![Create Room Window](https://user-images.githubusercontent.com/53288101/211238445-2bfa5978-1534-4183-9c6c-2e085cc43f04.png)
+
 ズームインとアウトはスクロールで行い、部屋をドラッグすることで動かせます
 
 ## タイルの追加
